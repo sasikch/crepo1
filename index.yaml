@@ -1,0 +1,13 @@
+apiVersion: v1
+entries:
+  myapp1:
+  - apiVersion: v2
+    appVersion: "1"
+    created: "2026-06-26T05:36:32.453779207Z"
+    description: A Helm chart for Kubernetes
+    digest: 4c67088854510bb60f057e248b32fb129dcd3743716f4f7c3b72553253b378a9
+    name: myapp1
+    urls:
+    - myapp1-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-06-26T05:36:32.453402195Z"
